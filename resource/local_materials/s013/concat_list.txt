@@ -1,0 +1,8 @@
+file 'frame_01_cover.mp4'
+file 'frame_02_seasons.mp4'
+file 'frame_03_clover.mp4'
+file 'frame_04_osmia.mp4'
+file 'frame_05_koffer.mp4'
+file 'frame_06_plakette.mp4'
+file 'frame_07_tools.mp4'
+file 'frame_08_hanna.mp4'

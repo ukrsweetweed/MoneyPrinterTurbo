@@ -8,6 +8,9 @@ metadata:
   upstream: "https://github.com/harry0703/MoneyPrinterTurbo"
 ---
 
+> Связи: [[_MOC_GreenHeroes]]
+
+
 # MoneyPrinterTurbo Video Generation
 
 The user only needs to provide a video topic or script. Complete installation, configuration reuse, generation, waiting, and final MP4 delivery automatically. Do not stop after giving instructions or commands.

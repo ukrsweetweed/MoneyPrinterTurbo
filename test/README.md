@@ -1,3 +1,6 @@
+
+> Связи: [[_MOC_GreenHeroes]]
+
 # MoneyPrinterTurbo Test Directory
 
 This directory contains unit tests for the **MoneyPrinterTurbo** project.
