@@ -2,20 +2,33 @@ PUNCTUATIONS = [
     "?",
     ",",
     ".",
-
+    "、",
     ";",
     ":",
     "!",
     "…",
-
-
-
-
-
-
-
+    "？",
+    "，",
+    "。",
+    "、",
+    "；",
+    "：",
+    "！",
     "...",
-    # Standard sentence boundary punctuations
+    # 阿拉伯语常用标点也应作为自然断句点，避免脚本文本和 edge-tts
+    # 返回的字幕停顿边界不一致，导致后续逐行匹配失败。
+    "،",
+    "؛",
+    "؟",
+    # Full stops of scripts that do not use ".": Devanagari and Bengali danda,
+    # Urdu, Burmese, Khmer and Ethiopic. Edge TTS word boundaries leave these
+    # out or attach them to the last word, so they must end script lines too.
+    "।",
+    "॥",
+    "۔",
+    "။",
+    "។",
+    "።",
 ]
 
 TASK_STATE_FAILED = -1
